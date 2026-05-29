@@ -1,0 +1,516 @@
+@font-face {
+  font-family: "Reckless";
+  src: url(./font/RecklessCondensedS-TRIAL-Book.woff);
+}
+
+@font-face {
+  font-family: "figtree";
+  src: url(./font/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2);
+}
+
+@font-face {
+  font-family: "midnight";
+  src: url(./font/midnight-sans-rd-12-medium-trial.otf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "figtree", sans-serif;
+  background-color: #fffefb;
+  color: #111;
+}
+
+/* navbar ji */
+header {
+  background-color: #f2f3eb;
+  margin: 1rem 0;
+  border-radius: 16px;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+
+  max-width: 1400px;
+  margin: auto;
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.nav-right {
+  justify-content: flex-end;
+  align-items: center;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.nav-left a {
+  font-size: 1rem;
+}
+
+.nav-left i {
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.nav-right i {
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+#menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  nav {
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .nav-left {
+    display: none;
+  }
+
+  .nav-right {
+    flex: unset;
+  }
+
+  .nav-right a {
+    display: none;
+  }
+
+  #menu-icon {
+    display: block;
+    font-size: 2rem;
+  }
+
+  .nav-logo img {
+    width: 110px;
+  }
+}
+
+main {
+  padding: 10px;
+}
+
+/* sec-1 */
+#section1 {
+  position: relative;
+  height: 90vh;
+  padding: 6rem 4rem;
+
+  background-image: url("https://www.twoleavestea.com/cdn/shop/files/AlpineBerry.webp?v=1774284236&width=1800");
+  background-position: center;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 1.5rem;
+  border-radius: 20px;
+  overflow: hidden;
+  color: white;
+}
+
+#section1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+#section1 h1 {
+  font-family: "Reckless";
+  font-size: clamp(3rem, 7vw, 5rem);
+  max-width: 600px;
+  line-height: 1;
+  z-index: 3;
+}
+
+#section1 p {
+  z-index: 3;
+  font-size: 1.5rem;
+  max-width: 500px;
+  line-height: 1.2;
+}
+
+.cta-btn {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  /* border: none; */
+  background-color: #0d0d0e;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  font-family: "midnight";
+  z-index: 3;
+}
+
+.cta-btn:hover {
+  background-color: #fff;
+  color: black;
+  border: 1px solid black;
+}
+
+@media (max-width: 768px) {
+  #section1 {
+    background-image: url("https://www.twoleavestea.com/cdn/shop/files/AlpineBerry_mobile.webp?v=1774284087&width=720");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    text-align: center;
+  }
+
+  #section1 {
+    padding: 3rem 1.5rem;
+    height: 80vh;
+  }
+
+  #section1 h1 {
+    font-size: 3rem;
+  }
+
+  #section1 p {
+    font-size: 1rem;
+  }
+
+  #section1 button {
+    padding: 1rem 4rem;
+  }
+}
+
+/* sec-2 */
+#section2 {
+  padding: 6rem 4rem;
+  position: relative;
+}
+
+.section2-heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.section2-heading h1 {
+  font-family: "Reckless";
+  font-size: clamp(2.8rem, 5vw, 5.2rem);
+  text-align: center;
+  line-height: 0.95;
+  letter-spacing: -1px;
+
+  max-width: 850px;
+  color: #111;
+}
+
+.sec-btn {
+  padding: 0.8rem 1.4rem;
+  font-family: "midnight";
+  border-radius: 15px;
+  border: 2px solid #111;
+  background: rgba(180, 59, 180, 0.699);
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  rotate: -5deg;
+}
+
+.sec-btn:hover {
+  transform: rotate(10deg);
+  background: #111;
+  color: white;
+}
+
+.card-container {
+  padding-top: 1rem;
+  display: flex;
+  gap: 2rem;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+
+  padding-bottom: 1rem;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: none;
+}
+
+.card-container::-webkit-scrollbar {
+  display: none;
+}
+
+.slide-arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid black;
+  background: white;
+  backdrop-filter: blur(10px);
+  color: #111;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.3rem;
+  font-weight: 900;
+  cursor: pointer;
+
+  position: absolute;
+  top: 55%;
+  right: 2rem;
+
+  z-index: 20;
+}
+
+.card {
+  flex: 0 0 300px;
+  scroll-snap-align: start;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-top {
+  position: relative;
+  cursor: pointer;
+  background: #eceee4;
+  border-radius: 28px;
+  padding: 1.2rem;
+
+  overflow: hidden;
+  border: 1px solid #bbbdb42d;
+}
+
+.card-top img {
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card-top-text {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-top-text button {
+  border: 1px solid #bbbdb494;
+  background: white;
+  font-family: "midnight";
+  padding: 0.3rem 0.5rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.card-top-text span {
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.card-btm-text {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background: #2f4d3c;
+  color: white;
+  padding: 0.7rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card-btm-text:hover {
+  background: #111;
+}
+
+.card-btm-text i {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-btm {
+  padding-top: 1.2rem;
+}
+
+.card-btm h1 {
+  font-family: "reckless";
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 0.7rem;
+}
+
+.card-btm h3 {
+  color: #2f4d3c;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.9rem;
+}
+
+.card-btm p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  #section2 {
+    padding: 4rem 1.5rem;
+  }
+
+  .section2-heading h1 {
+    font-size: 3rem;
+  }
+}
+
+.explore {
+  margin-top: 10px;
+  padding-bottom: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* sec-3 */
+#section3 {
+  padding: 6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-top: 1px solid rgba(112, 109, 109, 0.418);
+}
+
+.sec-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+#section3 .sec-btn {
+  background-color: rgb(228, 151, 8);
+}
+#section3 h2 {
+  font-family: "Reckless";
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 0.95;
+  font-weight: 400;
+  max-width: 700px;
+  color: #111;
+}
+
+#section3 input {
+  background-color: white;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.377);
+  cursor: pointer;
+  width: 100%;
+  max-width: 400px;
+}
+
+#section3 p {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.discover-btns {
+  padding-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  max-width: 700px;
+  width: 100%;
+}
+
+.discover-btns button {
+  padding: 8px 16px;
+  border: 1px solid black;
+  border-radius: 15px;
+  background-color: rgba(162, 219, 238, 0.411);
+  font-family: "Reckless";
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.discover-btns button:hover {
+  transform: translateY(-2px);
+  background-color: rgb(8, 8, 100);
+  color: white;
+}
+
+/* sec-4 */
+#section4 {
+  height: 100vh;
+  background-image: url("https://www.twoleavestea.com/cdn/shop/files/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp?v=1771592855&width=1800");
+  background-position: center;
+  background-size: cover;
+}
